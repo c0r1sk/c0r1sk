@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @c0r1sk
+- 👋 Hi, I’m @DREW
 - 👀 I’m interested in learning more things about programming languages 
 - 🌱 I’m currently learning HTML, JavaScript
 - ⚡ Fun fact: I will sleep if I drink coffee
